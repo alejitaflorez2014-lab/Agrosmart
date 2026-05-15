@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sistema base AgroSmart Rural para registrar produccion de leche y maiz." />
   <title>AgroSmart Rural - Sistema base</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -20,7 +21,7 @@
       <button type="button" id="btnExportCSV">Exportar CSV</button>
       <button type="button" id="btnExportJSON">Exportar JSON</button>
       <button type="button" id="btnLimpiar">Limpiar</button>
-      <button type="button" id="btnTema">Tema</button>
+      <button type="button" id="btnTema">Tema oscuro</button>
     </div>
   </header>
 
@@ -69,12 +70,12 @@
         <textarea id="nota" rows="3" placeholder="Ej: Dia lluvioso, hubo poco pasto"></textarea>
 
         <button type="submit" class="principal">Registrar</button>
-        <p id="mensaje" class="mensaje">Listo para registrar datos.</p>
+        <p id="mensaje" class="mensaje" aria-live="polite">Listo para registrar datos.</p>
       </form>
 
       <aside class="reporte">
         <h2>Reporte rapido</h2>
-        <p id="reporteTexto">Aun no hay informacion suficiente para generar recomendaciones.</p>
+        <p id="reporteTexto" aria-live="polite">Aun no hay informacion suficiente para generar recomendaciones.</p>
         <canvas id="grafico" width="520" height="260" aria-label="Grafico de produccion"></canvas>
       </aside>
     </section>
